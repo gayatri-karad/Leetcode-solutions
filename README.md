@@ -33,6 +33,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0567-permutation-in-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0567-permutation-in-string) |
 ## Sliding Window
 |  |
@@ -66,6 +67,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
