@@ -41,6 +41,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Sliding Window
@@ -94,6 +95,7 @@
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2965-find-missing-and-repeated-values](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -101,6 +103,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Binary Search
 |  |
 | ------- |
