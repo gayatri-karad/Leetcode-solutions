@@ -89,6 +89,7 @@
 | [0054-spiral-matrix](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0075-sort-colors) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0204-count-primes) |
@@ -111,6 +112,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
