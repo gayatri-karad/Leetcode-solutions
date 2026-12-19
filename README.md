@@ -20,6 +20,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0344-reverse-string) |
@@ -40,6 +41,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -54,6 +56,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0509-fibonacci-number) |
