@@ -92,6 +92,7 @@
 | [0031-next-permutation](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0054-spiral-matrix](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0075-sort-colors) |
@@ -192,4 +193,5 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
