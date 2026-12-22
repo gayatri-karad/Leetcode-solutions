@@ -13,6 +13,7 @@
 | [0088-merge-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0567-permutation-in-string) |
@@ -59,6 +60,7 @@
 | [0007-reverse-integer](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0189-rotate-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
@@ -102,6 +104,7 @@
 | [0088-merge-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0189-rotate-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
