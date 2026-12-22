@@ -14,6 +14,7 @@
 | [0125-valid-palindrome](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0567-permutation-in-string) |
@@ -46,6 +47,7 @@
 | [0013-roman-to-integer](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0202-happy-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0567-permutation-in-string) |
@@ -62,6 +64,7 @@
 | [0009-palindrome-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
@@ -207,4 +210,8 @@
 | ------- |
 | [0039-combination-sum](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0040-combination-sum-ii) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
