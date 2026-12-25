@@ -112,6 +112,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0189-rotate-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0204-count-primes) |
+| [0216-combination-sum-iii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0216-combination-sum-iii) |
 | [0238-product-of-array-except-self](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0268-missing-number) |
@@ -212,6 +213,7 @@
 | ------- |
 | [0039-combination-sum](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0040-combination-sum-ii) |
+| [0216-combination-sum-iii](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0216-combination-sum-iii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
