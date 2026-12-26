@@ -40,7 +40,7 @@ public:
     }
      long long maxSum=leftsum;
     for(int i=0;i<k;i++){
-        leftsum-=nums[k-1-i];
+        leftsum-=nums[k-1-i];//basically removing the middle elements from sum  and adding the right end elements
         rightsum+=nums[n-1-i];
         maxSum= max(maxSum,leftsum+rightsum);
     }
