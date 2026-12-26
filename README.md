@@ -57,6 +57,7 @@
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Math
 |  |
 | ------- |
@@ -120,6 +121,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2965-find-missing-and-repeated-values](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
@@ -127,6 +129,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Binary Search
 |  |
 | ------- |
