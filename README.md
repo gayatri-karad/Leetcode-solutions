@@ -84,6 +84,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -221,4 +222,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0202-happy-number) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/gayatri-karad/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
