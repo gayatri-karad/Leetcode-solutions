@@ -11,7 +11,8 @@
 class Solution {
 public:
     ListNode* middleNode(ListNode* head) {
-        ListNode* temp=head;
+/*
+    ListNode* temp=head;
         long long size=1;
         while(temp->next!=NULL){
             temp=temp->next;
@@ -29,5 +30,14 @@ public:
             }
         }
     return var;
+*/  
+    //so basically slow moves by one step and fast by two steps so when fast is at ending slow is at the valid middle  
+     ListNode* slow=head;
+     ListNode* fast=head;
+     while(fast!=NULL && fast->next!=NULL){
+        slow=slow->next;
+        fast=fast->next->next;
+     }
+    return slow;
     }
 };
